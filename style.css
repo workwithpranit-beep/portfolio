@@ -1,0 +1,87 @@
+
+body {
+  margin: 0;
+  font-family: 'Courier New', monospace;
+  background: #0b0f1a;
+  color: #00ff9c;
+}
+
+.terminal {
+  height: 100vh;
+  background: black;
+  padding: 20px;
+}
+
+.terminal-header {
+  color: #00ff9c;
+  margin-bottom: 10px;
+}
+
+#terminal-text {
+  white-space: pre-wrap;
+  font-size: 16px;
+}
+
+.content {
+  padding: 60px 15%;
+  background: #0b0f1a;
+  color: #ffffff;
+}
+
+.content h1 {
+  color: #00ff9c;
+}
+
+.content h2 {
+  color: #00ff9c;
+  margin-top: 40px;
+}
+
+
+.contact-terminal {
+  background: black;
+  color: #00ff9c;
+  padding: 60px 15%;
+  font-family: 'Courier New', monospace;
+}
+
+.contact-terminal label {
+  display: block;
+  margin-bottom: 15px;
+}
+
+.contact-terminal input,
+.contact-terminal textarea {
+  width: 100%;
+  background: black;
+  border: 1px solid #00ff9c;
+  color: #00ff9c;
+  padding: 8px;
+  font-family: inherit;
+}
+
+.contact-terminal input:focus,
+.contact-terminal textarea:focus {
+  outline: none;
+  box-shadow: 0 0 5px #00ff9c;
+}
+
+.contact-terminal button {
+  background: transparent;
+  color: #00ff9c;
+  border: 1px solid #00ff9c;
+  padding: 10px 25px;
+  cursor: pointer;
+  font-family: inherit;
+  margin-top: 10px;
+}
+
+.contact-terminal button:hover {
+  background: #00ff9c;
+  color: black;
+}
+
+#form-status {
+  margin-top: 20px;
+  white-space: pre-wrap;
+}
